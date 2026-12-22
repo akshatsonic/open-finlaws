@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Raw downloaded binaries (keep .gitkeep)
+corpus/raw/*
+!corpus/raw/.gitkeep
+
+# Local databases
+*.db
+*.sqlite3
+
+# OS
+.DS_Store

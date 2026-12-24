@@ -8,14 +8,14 @@ Indian fintechs operate across a fragmented regulatory landscape—**RBI, NPCI, 
 
 ---
 
-## Documentation
+## Documentation & Roadmap
 
-Start with the [Documentation Index](docs/README.md):
-- [01. System Architecture](docs/01-architecture.md)
-- [02. Data Model & Regulatory Versioning](docs/02-data-model-and-versioning.md)
-- [03. Ingestion, Scraping Hygiene & PDF Parsing](docs/03-ingestion-and-scraping.md)
-- [04. AI Agent, Citations & Guardrails](docs/04-ai-agent-and-citations.md)
-- [05. Implementation Roadmap](docs/05-roadmap.md)
+- [ROADMAP.md](ROADMAP.md) — Phased plan from core schema to the hosted public platform
+- [docs/README.md](docs/README.md) — Documentation index:
+  - [01. System Architecture](docs/01-architecture.md)
+  - [02. Data Model & Regulatory Versioning](docs/02-data-model-and-versioning.md)
+  - [03. Ingestion, Scraping Hygiene & PDF Parsing](docs/03-ingestion-and-scraping.md)
+  - [04. AI Agent, Citations & Guardrails](docs/04-ai-agent-and-citations.md)
 
 ## Repository Structure
 

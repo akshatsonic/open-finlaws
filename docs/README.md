@@ -8,7 +8,7 @@
 2. [02. Data Model & Regulatory Versioning](02-data-model-and-versioning.md) — Canonical circular schema, entity-type taxonomy, and the `AMENDS` / `SUPERSEDES` lineage model.
 3. [03. Ingestion, Scraping Hygiene & PDF Parsing](03-ingestion-and-scraping.md) — Regulator feed priorities, polite/legal collection rules, handling the "NPCI Wall", and table-preserving PDF parsing.
 4. [04. AI Agent, Citations & Guardrails](04-ai-agent-and-citations.md) — Citation-strict retrieval, refusal rules, structured diff digests, PRD/feature checking, and evaluation.
-5. [05. Implementation Roadmap](05-roadmap.md) — Phased rollout from v0.1 core schema & RBI collector to v1.0 multi-regulator + MCP server.
+5. [ROADMAP.md](../ROADMAP.md) — Phased rollout from `v0.1` core schema & RBI collector to the hosted public platform (`v1.0`).
 
 ## Core Design Principles
 
